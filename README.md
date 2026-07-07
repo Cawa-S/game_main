@@ -6,6 +6,4 @@ I am Netology student.
 
 It's me again.
 
-New line
-
-How borring it is to start all over again!
+New line. New line again!
